@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Bein Spor Haber Yayını</title>
+  <style>
+    body {
+      background-color: #111;
+      color: white;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      padding: 40px;
+    }
+    video {
+      width: 80%;
+      max-width: 800px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Bein Spor Haber Canlı Yayın</h1>
+  
+  <video controls autoplay>
+    <source src="https://raw.githubusercontent.com/tecotv2025/tecotv/refs/heads/main/playlist/Bein_Spor_Haber.m3u8" type="application/x-mpegURL">
+    Tarayıcınız bu yayını desteklemiyor.
+  </video>
+
+</body>
+</html>
